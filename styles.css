@@ -1,7 +1,7 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background: #46dee9;
+  background: #141428;
 
   display: flex;
   justify-content: center;
@@ -15,13 +15,24 @@ body {
   padding: 30px;
   border-radius: 10px;
   text-align: center;
-box-shadow: 0 0 20px rgba(0,0,0,0.3);
-border: 2px solid #6c63ff;
+
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  border: 2px solid #6c63ff;
+}
+
+h1 {
+  color: #6c63ff;
 }
 
 button {
-  background: #412ac0;
-  color: rgb(230, 238, 240);
+  background: #ff4d6d;
+  color: white;
   border: none;
-  padding: 10px 20px;
+  padding: 15px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e63956;
 }
